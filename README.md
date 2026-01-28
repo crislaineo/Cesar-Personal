@@ -1,0 +1,1 @@
+Projeto desenvolvido por toda a turma, que somam 20 pessoas, do curso de Front-end do SENAI, passada pelo professor Ikaro Santana. Atuei como lider do grupo de Design UI/UX, onde juntos conseguimos finalizar o projeto do site de um Personal Trainer.
